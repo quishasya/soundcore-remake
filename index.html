@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundCore</title>
+
+    <!-- Remix Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Flowbite -->
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <!-- css -->
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="font-outfit">
+    <!-- Hero & Navbar -->
+    <section class="relative">
+        <header class="px-3 z-10 absolute w-full lg:px-10 lg:py-3">
+            <div class="relative py-2 border-b border-white">
+                <div class="flex justify-between gap-x-10 w-full top-0 text-white items-center">
+                    <h1 class="italic text-lg lg:text-xl">soundcore</h1>
+                    <div>
+                        <a class="md:hidden" id="cart" href="#"><i class="ri-shopping-cart-2-line"></i></a>
+                        <a class="md:hidden" id="menu" href="#"><i class="ri-menu-line"></i></a>
+                        <a id="user" href="#"><i class="ri-user-line"></i></a>
+
+                        <!-- Navbar dekstop -->
+                        <nav class="hidden md:flex text-sm gap-x-2 lg:text-sm">
+                            <a href="#new" class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300">New Releases</a>
+                            <a href="all-product.html" class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300">All Product</a>
+                            <a href="#footer" class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300">Support</a>
+                            <a href="#footer" class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300">Contact</a>
+                            <span></span>
+                            <a href="#" id="cart"><i class="ri-shopping-cart-2-line"></i></a>
+                            <a class="md:hidden lg:flex" id="menu" href="#"><i class="ri-menu-line"></i></a>
+                            <a id="user" href="#"><i class="ri-user-line"></i></a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Login -->
+            <div id="login" class="hidden absolute right-5 bg-white text-center w-fit p-4 flex-col gap-y-3 rounded-lg">
+                <p class="font-light text-sm">Save 10% on Your Next Order</p>
+                <button class="bg-[#15BBEF] w-full py-1 rounded-full text-white hover:bg-[#2ecefe] transition-all duration-300"><a href="login.html">Sign Up</a></button>
+                <p class="font-light text-sm">Already a Member? <a href="login.html" class="text-[#15bbef] underline">Log in</a></p>
+            </div>
+
+            <!-- Cart -->
+            <div class="cart hidden flex-col bg-white min-h-screen absolute top-0 left-0 right-0
+            md:w-fit">
+                <div class="flex justify-between p-4 items-center">
+                    <p class="text-xl">My Cart</p>
+                    <a href="#" id="close"><i class="ri-close-line text-xl text-[#999999] hover:text-black"></i></a>
+                </div>
+                <hr class="text-[#999999]">
+                <div class="text-center">
+                    <div>
+                        <img src="assets/cartisempty.webp" alt="">
+                    </div>
+                    <p>Your cart is empty</p>
+                    <button class="bg-[#15beff] w-50 py-2 rounded-full text-white mt-2"><a href="all-product.html">Continue Shopping</a></button>
+                </div>
+            </div>
+
+            <!-- Navbar mobile -->
+             <nav id="navbar" class="hidden flex-col absolute bg-white w-full p-3 top-0 left-0 gap-y-2">
+                <i class="ri-close-line inline-block transition-transform duration-700 hover:rotate-180"></i>
+                <span class="h-2"></span>
+                <a href="#new" class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300">New Releases</a>
+                <a href="all-product.html" class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300">All Products</a>
+                <a href="#footer" class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300">Support</a>
+                <a href="#footer" class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300">Contact</a>
+                <span class="h-2"></span>
+             </nav>
+        </header>
+
+        <!-- hero -->
+         <div class="relative">
+            <!-- img -->
+            <div>
+                <img class="md:hidden" src="./assets/DTC_Landing_page_banner_soundcore_US_732x1168_c541fb9d-597b-4b9d-b2a7-98daccb11ae8.webp" alt="">
+                <img class="hidden md:flex lg:hidden" src="./assets/hero-tablet.webp" alt="">
+                <img class="hidden md:hidden lg:flex" src="./assets/hero-1200.webp" alt="">
+                <div class="absolute inset-0 bg-linear-to-t from-black/85 via-black/15 to-transparent"></div>
+            </div>
+            <!-- text -->
+            <div class="absolute bottom-10 left-5 text-white md:top-20 lg:top-40 lg:left-15">
+                <span class="tracking-tight font-medium leading-10 text-[40px] md:text-[34px] lg:text-[48px]">Ease The Noise. <br> Hear The Calm. <br> Drift Off.</span>
+                <p class="pt-3 font-light w-100">Advanced noise cancellation designed to help you relax, focus, and unwind anytime.</p>
+            </div>
+         </div>
+    </section>
+
+    <!-- Sound On. Move On. -->
+    <section class="lg:mx-10">
+        <div class="mx-5 my-10 lg:flex lg:justify-between lg:items-center">
+            <div class="mb-4">
+                <h2 class="text-[40px] font-medium lg:text-[45px]">Sound On. Move On.</h2>
+            </div>
+            <!-- bawahnya -->
+            <div class="flex gap-x-4 justify-start">
+                <!-- item1 -->
+                 <div class="border-r-3 border-gray-200 w-40 pr-5">
+                    <p>85 Million+ Units Sold</p>
+                 </div>
+                <!-- item2 -->
+                 <div class="border-r-3 border-gray-200 w-50 pr-5">
+                    <p>52 Million Global Users</p>
+                 </div>
+                <!-- item3 -->
+                 <div class="md:w-50">
+                    <p>World's Leading* Wireless Headphone Brand</p>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Product -->
+    <section id="new" class="lg:mx-10">
+        <!-- ini 1 item -->
+        <div class="group">
+            <div class="relative mx-4 rounded-2xl overflow-hidden mb-4 ">
+                <!-- img -->
+                <img class="w-250 h-100 object-cover scale-x-100 lg:w-full group-hover:scale-105 transition-all duration-300" src="./assets/32d9428d-bef9-42d1-a512-8c5fd5b420d8_Secondary_banner_PC_1664x640_US.webp" alt="">
+                <!-- gradient -->
+                <div class="absolute inset-0 bg-linear-to-t from-black/70 via-black/15 to-transparent"></div>
+
+                <!-- content -->
+                <div class="absolute bottom-6 left-5 text-white">
+                    <h3 class="text-[32px] font-medium pb-4 w-80 leading-10">World's First Mobile Theatre Station</h3>
+                    <button class="capitalize border border-white bg-white text-black px-4 py-2 rounded-full hover:bg-black hover:text-white transition-all duration-300">shop now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 item -->
+        <div class="mx-4 lg:flex lg:gap-x-4">
+            <!-- item 1 -->
+            <div class="relative rounded-2xl overflow-hidden mb-4 group">
+                <!-- img -->
+                <img class="w-250 h-100 object-cover group-hover:scale-105 transition-all duration-300" src="./assets/05a80026-0bcf-44fb-8b6d-3e716b9a006b_A3875ZQ1_PRC_1648x1280_US.webp" alt="">
+
+                <!-- content -->
+                <div class="absolute bottom-6 left-5 text-black">
+                    <h3 class="text-[26px] font-medium w-80 leading-10">AeroFit 2 Pro</h3>
+                    <p class="pb-5">One Switch, Two Worlds</p>
+                    <button class="capitalize border mr-2 border-black bg-transparent text-black px-6 py-2 rounded-full hover:bg-black hover:text-white transition-all duration-300">learn more</button>
+                    <button class="capitalize border border-black bg-black text-white px-4 py-2 rounded-full hover:bg-transparent hover:text-black transition-all duration-300">shop now</button>
+                </div>
+            </div>
+            <!-- item 2 -->
+            <div class="relative rounded-2xl overflow-hidden mb-4 group">
+                <!-- img -->
+                <img class="w-250 h-100 object-cover group-hover:scale-105 transition-all duration-300" src="./assets/1ac3e32f-a1e5-44de-96fa-dc4d51c1d6c8_1664_1280-1_2048x.webp" alt="">
+
+                <!-- content -->
+                <div class="absolute bottom-6 left-5 text-black">
+                    <h3 class="text-[26px] font-medium w-80 leading-10">AeroClip</h3>
+                    <p class="pb-5">Flexible and Comfortable Clip-on Earbuds</p>
+                    <button class="capitalize border border-black bg-black text-white px-4 py-2 rounded-full hover:bg-transparent hover:text-black transition-all duration-300">shop now</button>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="my-6 mx-5 lg:mx-12">
+        <div class="py-4">
+            <h1 class="text-[40px]">Shop Popular Categories</h1>
+        </div>
+
+        <!-- Card Category wrapper -->
+        <div>
+            <div class="grid grid-cols-2 gap-x-4 md:grid-cols-3 lg:grid-cols-6">
+            <!-- card 1 -->
+             <div class="bg-[#EAEAEC] flex flex-col items-center justify-center w-auto rounded-2xl p-4 mb-4 group">
+                <!-- img -->
+                <a href="#" class="group-hover:scale-110 transition-all duration-300">
+                    <img class="w-30 h-30" src="./assets/87547eec-6fb6-4c2c-9970-1e3f1b3b9eef_D23511_780x.avif" alt="">
+                </a>
+                <p class="text-md">Projectors</p>
+             </div>
+            <!-- card 1 -->
+             <div class="bg-[#EAEAEC] flex flex-col items-center justify-center w-auto rounded-2xl p-4 mb-4 group">
+                <!-- img -->
+                <a href="#" class="group-hover:scale-110 transition-all duration-300">
+                    <img class="w-30 h-30" src="./assets/87547eec-6fb6-4c2c-9970-1e3f1b3b9eef_D23511_780x.avif" alt="">
+                </a>
+                <p class="text-md">Projectors</p>
+             </div>
+            <!-- card 1 -->
+             <div class="bg-[#EAEAEC] flex flex-col items-center justify-center w-auto rounded-2xl p-4 mb-4 group">
+                <!-- img -->
+                <a href="#" class="group-hover:scale-110 transition-all duration-300">
+                    <img class="w-30 h-30" src="./assets/87547eec-6fb6-4c2c-9970-1e3f1b3b9eef_D23511_780x.avif" alt="">
+                </a>
+                <p class="text-md">Projectors</p>
+             </div>
+            <!-- card 1 -->
+             <div class="bg-[#EAEAEC] flex flex-col items-center justify-center w-auto rounded-2xl p-4 mb-4 group">
+                <!-- img -->
+                <a href="#" class="group-hover:scale-110 transition-all duration-300">
+                    <img class="w-30 h-30" src="./assets/87547eec-6fb6-4c2c-9970-1e3f1b3b9eef_D23511_780x.avif" alt="">
+                </a>
+                <p class="text-md">Projectors</p>
+             </div>
+            <!-- card 1 -->
+             <div class="bg-[#EAEAEC] flex flex-col items-center justify-center w-auto rounded-2xl p-4 mb-4 group">
+                <!-- img -->
+                <a href="#" class="group-hover:scale-110 transition-all duration-300">
+                    <img class="w-30 h-30" src="./assets/87547eec-6fb6-4c2c-9970-1e3f1b3b9eef_D23511_780x.avif" alt="">
+                </a>
+                <p class="text-md">Projectors</p>
+             </div>
+            <!-- card 1 -->
+             <div class="bg-[#EAEAEC] flex flex-col items-center justify-center w-auto rounded-2xl p-4 mb-4 group">
+                <!-- img -->
+                <a href="#" class="group-hover:scale-110 transition-all duration-300">
+                    <img class="w-30 h-30" src="./assets/87547eec-6fb6-4c2c-9970-1e3f1b3b9eef_D23511_780x.avif" alt="">
+                </a>
+                <p class="text-md">Projectors</p>
+             </div>
+            
+            </div>
+        </div>
+    </section>
+
+    <!-- Soundocre Fan's Favorites -->
+    <section class="lg:mx-8">
+        <div class="mx-5 my-8 flex justify-between items-center">
+            <h1 class="text-[40px] leading-12">Explore soundcore's Fan Favorites</h1>
+            <p class="text-[#5e5e5e] hover:text-black transition-all duration-300 cursor-pointer">See All Products</p>
+        </div>
+
+        <div class="overflow-x-auto no-scrollbar">
+            <!-- carousel -->
+            <div class="mx-5 flex gap-x-2">
+                <!-- caroisel item -->
+                <div class="group shrink-0 block relative overflow-hidden">
+                    <!-- img -->
+                    <div>
+                        <img class="w-60 h-70 object-cover group-hover:scale-110 transition-all duration-300 ease-in-out" src="./assets/4708d660-d2e9-4eab-babc-6069047f9232_maskgroup_780x.webp" alt="">
+                        <div class="w-60 h-70 absolute min-w-auto inset-0 bg-linear-to-t from-black/40 via-black/5 to-transparent"></div>
+                    </div>
+                    <!-- text -->   
+                    <div class="absolute bottom-4 left-5 text-white">
+                        <p class="capitalize text-[24px]">recorder</p>
+                    </div>
+                </div>
+                <!-- caroisel item -->
+                <div class="group shrink-0 block relative overflow-hidden">
+                    <!-- img -->
+                    <div>
+                        <img class="w-60 h-70 object-cover group-hover:scale-110 transition-all duration-300 ease-in-out" src="./assets/4708d660-d2e9-4eab-babc-6069047f9232_maskgroup_780x.webp" alt="">
+                        <div class="w-60 h-70 absolute min-w-auto inset-0 bg-linear-to-t from-black/40 via-black/5 to-transparent"></div>
+                    </div>
+                    <!-- text -->   
+                    <div class="absolute bottom-4 left-5 text-white">
+                        <p class="capitalize text-[24px]">recorder</p>
+                    </div>
+                </div>
+                <!-- caroisel item -->
+                <div class="group shrink-0 block relative overflow-hidden">
+                    <!-- img -->
+                    <div>
+                        <img class="w-60 h-70 object-cover group-hover:scale-110 transition-all duration-300 ease-in-out" src="./assets/4708d660-d2e9-4eab-babc-6069047f9232_maskgroup_780x.webp" alt="">
+                        <div class="w-60 h-70 absolute min-w-auto inset-0 bg-linear-to-t from-black/40 via-black/5 to-transparent"></div>
+                    </div>
+                    <!-- text -->   
+                    <div class="absolute bottom-4 left-5 text-white">
+                        <p class="capitalize text-[24px]">recorder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Straight from our fans -->
+     <section class="mb-20 mt-10 lg:mx-9">
+        <div class="mx-4">
+            <div>
+                <h1 class="text-[40px]">Straight from our Fans</h1>
+            </div>
+            <!-- carousel -->
+             <div class="mb-8 mt-3 flex overflow-x-auto no-scrollbar gap-x-4">
+                <!-- card -->
+                 <div class="shrink-0 border border-[#EAEAEC] bg-[#EAEAEC] px-4 py-4 rounded-2xl w-90 hover:bg-white transition-all duration-300 hover:border-[#17BBEF]">
+                    <!-- atas -->
+                     <div>
+                        <p class="pl-1 font-medium">Luke Kline</p>
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <div class="mt-8">
+                            <span class="text-2xl">
+                                "These are awesome ! Super comfortable and the sound is great for open ear buds. Highly recommend."
+                            </span>
+                        </div>
+                     </div>
+                    <!-- bawah -->
+                     <div class="mt-14">
+                        <!-- produk -->
+                         <div class="flex gap-x-4 items-center bg-[#F7F8F9] p-2 rounded-lg">
+                            <!-- img -->
+                             <div>
+                                <img class="w-30" src="./assets/sleep-earbuds.webp" alt="">
+                             </div>
+                            <!-- namaproduk -->
+                             <div>
+                                <p class="text-sm">Sleep A20 | Next-Level Sleep Earbuds with Enhanced Comfort</p>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+                <!-- card -->
+                 <div class="shrink-0 border border-[#EAEAEC] bg-[#EAEAEC] px-4 py-4 rounded-2xl w-90 hover:bg-white transition-all duration-300 hover:border-[#17BBEF]">
+                    <!-- atas -->
+                     <div>
+                        <p class="pl-1 font-medium">Luke Kline</p>
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <div class="mt-8">
+                            <span class="text-2xl">
+                                "These are awesome ! Super comfortable and the sound is great for open ear buds. Highly recommend."
+                            </span>
+                        </div>
+                     </div>
+                    <!-- bawah -->
+                     <div class="mt-14">
+                        <!-- produk -->
+                         <div class="flex gap-x-4 items-center bg-[#F7F8F9] p-2 rounded-lg">
+                            <!-- img -->
+                             <div>
+                                <img class="w-30" src="./assets/sleep-earbuds.webp" alt="">
+                             </div>
+                            <!-- namaproduk -->
+                             <div>
+                                <p class="text-sm">Sleep A20 | Next-Level Sleep Earbuds with Enhanced Comfort</p>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+                <!-- card -->
+                 <div class="shrink-0 border border-[#EAEAEC] bg-[#EAEAEC] px-4 py-4 rounded-2xl w-90 hover:bg-white transition-all duration-300 hover:border-[#17BBEF]">
+                    <!-- atas -->
+                     <div>
+                        <p class="pl-1 font-medium">Luke Kline</p>
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <div class="mt-8">
+                            <span class="text-2xl">
+                                "These are awesome ! Super comfortable and the sound is great for open ear buds. Highly recommend."
+                            </span>
+                        </div>
+                     </div>
+                    <!-- bawah -->
+                     <div class="mt-14">
+                        <!-- produk -->
+                         <div class="flex gap-x-4 items-center bg-[#F7F8F9] p-2 rounded-lg">
+                            <!-- img -->
+                             <div>
+                                <img class="w-30" src="./assets/sleep-earbuds.webp" alt="">
+                             </div>
+                            <!-- namaproduk -->
+                             <div>
+                                <p class="text-sm">Sleep A20 | Next-Level Sleep Earbuds with Enhanced Comfort</p>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+                <!-- card -->
+                 <div class="shrink-0 border border-[#EAEAEC] bg-[#EAEAEC] px-4 py-4 rounded-2xl w-90 hover:bg-white transition-all duration-300 hover:border-[#17BBEF]">
+                    <!-- atas -->
+                     <div>
+                        <p class="pl-1 font-medium">Luke Kline</p>
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <div class="mt-8">
+                            <span class="text-2xl">
+                                "These are awesome ! Super comfortable and the sound is great for open ear buds. Highly recommend."
+                            </span>
+                        </div>
+                     </div>
+                    <!-- bawah -->
+                     <div class="mt-14">
+                        <!-- produk -->
+                         <div class="flex gap-x-4 items-center bg-[#F7F8F9] p-2 rounded-lg">
+                            <!-- img -->
+                             <div>
+                                <img class="w-30" src="./assets/sleep-earbuds.webp" alt="">
+                             </div>
+                            <!-- namaproduk -->
+                             <div>
+                                <p class="text-sm">Sleep A20 | Next-Level Sleep Earbuds with Enhanced Comfort</p>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+        </div>
+     </section>
+
+    <!-- Hampir footer -->
+    <section class="my-4">
+        <div class="relative">
+            <div class="w-full overflow-hidden">
+                <img src="./assets/eitscool.webp" alt="">
+            </div>
+            <div class="absolute flex-col items-center inset-0 text-black text-start top-24 left-6 md:top-38 lg:top-70 lg:left-10">
+                <h2 class="text-lg leading-6 md:text-[34px] md:leading-8 lg:text-[60px] lg:leading-16">World's Leading* <br>Wireless Headphone Brand</h2>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <!-- atas -->
+        <div class="bg-gray-100 py-6">
+            <div class="text-center md:text-xl">
+                Subscribe to our newsletter <br>
+                for the latest soundcore news, deals, and more.
+            </div>
+            <div class="flex flex-col items-center justify-center px-4 md:px-40 lg:flex-row lg:gap-x-4">
+                <input type="email" name="" placeholder="Enter your email" id="" class=" w-full bg-white border border-gray-300 rounded-full px-6 py-2 mt-4">
+                <button class="bg-[#17BBEF] w-full text-white rounded-full px-6 py-2 mb-8 ml-2 my-4 text-lg md:py-2">Subscribe</button>
+            </div>
+            <div>
+                <div class="text-center items-center justify-center mb-4">
+                    <input type="checkbox" name="policy" id="policy" class="mr-2" >
+                    <label for="policy">
+                        <span>I agree to the <a href="#" class="underline">Terms of Use </a>and <a href="#" class="underline">Privacy Policy.</a></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+        <!-- bawah -->
+         <div class="bg-black text-white px-10">
+            <!-- contact -->
+             <div class="border-b border-gray-400 mx-4">
+                <h2 class="text-lg font-medium pt-6 pl-5">Contact Soundcore</h2>
+                <div class="lg:flex lg:gap-x-20 my-8">
+                <!-- phone -->
+                    <div class="flex items-center gap-x-4 py-6 pl-5">
+                        <i class="ri-phone-line text-xl"></i>
+                        <div >
+                            <p>USA: <span>1-800-988-7973</span></p>
+                            <p>Monday to Friday 9:00AM - 5:00PM (PT)</p>
+                        </div>
+                    </div>
+                    <!-- email -->
+                    <div class="flex items-center gap-x-4 pb-5 pl-5 lg:mt-4">
+                        <i class="ri-mail-line text-xl"></i>
+                        <p class="font-medium">service@soundcore.com</p>
+                    </div>
+                </div>
+             </div>
+            <!-- Social media -->
+             <div class="mx-4 mb-8 lg:my-6">
+                <h2 class="text-lg font-medium pt-6 pl-5 mb-6">Buy on the soundcore Store</h2>
+                <div class="flex flex-col gap-y-4 py-6 pb-8 pr-4 lg:flex-row lg:justify-between">
+                    <!-- shipping -->
+                    <div class="flex items-center gap-x-4 pl-5">
+                        <i class="ri-truck-line text-xl"></i>
+                        <p class="font-light">Fast, Free Shipping</p>
+                    </div>
+                    <!-- shipping -->
+                    <div class="flex items-center gap-x-4 pl-5">
+                        <i class="ri-money-dollar-circle-line text-xl"></i>
+                        <p class="font-light">30-Day Money-Back Guarantee</p>
+                    </div>
+                    <!-- shipping -->
+                    <div class="flex items-center gap-x-4 pl-5">
+                        <i class="ri-settings-2-line text-xl"></i>
+                        <p class="font-light">Hassle-Free Warranty</p>
+                    </div>
+                    <!-- shipping -->
+                    <div class="flex items-center gap-x-4 pl-5">
+                        <i class="ri-headphone-line text-xl"></i>
+                        <p class="font-light">Lifetime Customer Support</p>
+                    </div>
+                </div>
+             </div>
+
+            <!-- Accordion -->
+            <div class="mx-4 lg:hidden">
+                <!-- 1 -->
+                <div id="accordion-flush" data-accordion="collapse" data-active-classes="bg-neutral-primary text-heading" data-inactive-classes="text-body">
+                    <!-- 1 -->
+                    <h2 id="accordion-flush-heading-1">
+                        <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-body border-b border-default gap-3" data-accordion-target="#accordion-flush-body-1" aria-expanded="true" aria-controls="accordion-flush-body-1">
+                        <span>Open-Ear Earbuds</span>
+                        <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-flush-body-1" class="hidden" aria-labelledby="accordion-flush-heading-1">
+                        <div class="border-b border-default text-body">
+                        <ul class="pb-6 font-light text-[#a6a6a6] text-xs">
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Open-Ear Earbuds</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Clip-On Earbuds</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">AeroFit Pro</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">AeroFit</li>
+                            
+                        </ul>
+                        </div>
+                    </div>
+                    <!-- 2 -->
+                     <h2 id="accordion-flush-heading-2">
+                        <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-body border-b border-default gap-3" data-accordion-target="#accordion-flush-body-2" aria-expanded="true" aria-controls="accordion-flush-body-2">
+                        <span>Headphone</span>
+                        <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-flush-body-2" class="hidden" aria-labelledby="accordion-flush-heading-2">
+                        <div class="border-b border-default text-body">
+                        <ul class="pb-6 font-light text-[#a6a6a6] text-xs">
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Headphones</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Over Ear Headphones</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Workout Headphones</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Noise Cancelling Headphones</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Headphone Accessories</li>
+                        </ul>
+                        </div>
+                    </div>
+                    <!-- 3 -->
+                     <h2 id="accordion-flush-heading-3">
+                        <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-body border-b border-default gap-3" data-accordion-target="#accordion-flush-body-3" aria-expanded="true" aria-controls="accordion-flush-body-3">
+                        <span>Earbuds</span>
+                        <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-flush-body-3" class="hidden" aria-labelledby="accordion-flush-heading-3">
+                        <div class="border-b border-default text-body">
+                        <ul class="pb-6 font-light text-[#a6a6a6] text-xs">
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">True Wireless Earbuds</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Waterproof Earbuds</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Wireless Earbuds for Android</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Earbuds for Small Ears</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Sleep Earbuds</li>
+                        </ul>
+                        </div>
+                    </div>
+                    <!-- 4 -->
+                     <h2 id="accordion-flush-heading-4">
+                        <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-body border-b border-default gap-3" data-accordion-target="#accordion-flush-body-4" aria-expanded="true" aria-controls="accordion-flush-body-4">
+                        <span>Speakers</span>
+                        <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-flush-body-4" class="hidden" aria-labelledby="accordion-flush-heading-4">
+                        <div class="border-b border-default text-body">
+                        <ul class="pb-6 font-light text-[#a6a6a6] text-xs">
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Bluetooth Speakers</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Party Speakers</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Bass Speakers</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Waterproof Bluetooth Speakers</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Outdoor Speakers</li>
+                        </ul>
+                        </div>
+                    </div>
+                    <!-- 5 -->
+                     <h2 id="accordion-flush-heading-5">
+                        <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-body border-b border-default gap-3" data-accordion-target="#accordion-flush-body-5" aria-expanded="true" aria-controls="accordion-flush-body-5">
+                        <span>Support</span>
+                        <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-flush-body-5" class="hidden" aria-labelledby="accordion-flush-heading-5">
+                        <div class="border-b border-default text-body">
+                        <ul class="pb-6 font-light text-[#a6a6a6] text-xs">
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Support Center</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Contact Us</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Order Tracker</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Process a Warranty</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Update Firmware</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Document & Drivers</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Refurbished Products Warranty</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Shipping Policy</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Prescription After Sales Policy</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">A3102 Speaker (Black) Recall</li>
+                        </ul>
+                        </div>
+                    </div>
+                    <!-- 6 -->
+                     <h2 id="accordion-flush-heading-6">
+                        <button type="button" class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-body border-b border-default gap-3" data-accordion-target="#accordion-flush-body-6" aria-expanded="true" aria-controls="accordion-flush-body-6">
+                        <span>Others</span>
+                        <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-flush-body-6" class="hidden" aria-labelledby="accordion-flush-heading-6">
+                        <div class="border-b border-default text-body">
+                        <ul class="pb-6 font-light text-[#a6a6a6] text-xs">
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Buy in Bulk</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Officially Certified Refurbished Products</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Education Discount</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Military & First Responders Discount</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Become an Affiliate</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Earn 10% Referral Cash</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">Blogs</li>
+                            <li class="py-4 border-b border-[#414141] mx-4 hover:text-[#17BBEF]">soundcoreCredits</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>                    
+            </div>
+
+            <!-- large screen footer --> 
+             <div class="mx-10 hidden lg:flex grid-cols-6 justify-between py-10">
+                <!-- col 1 -->
+                 <div class="flex-1">
+                    <!-- judul -->
+                    <div>
+                        <h2 class="font-medium text-lg mb-4">Open-Ear Earbuds</h2>
+                    </div>
+                    <div>
+                        <ul class="flex flex-col gap-y-4 text-sm text-[#999999]">
+                            <li class="hover:text-[#17BBEF]">Open-Ear Earbuds</li>
+                            <li class="hover:text-[#17BBEF]">Clip-On Earbuds</li>
+                            <li class="hover:text-[#17BBEF]">AeroFit Pro</li>
+                            <li class="hover:text-[#17BBEF]">AeroFit</li>
+                        </ul>
+                    </div>
+                 </div>
+                <!-- col 2 -->
+                 <div class="flex-1">
+                    <!-- judul -->
+                    <div>
+                        <h2 class="font-medium text-lg mb-4">Headphones</h2>
+                    </div>
+                    <div>
+                        <ul class="flex flex-col gap-y-4 text-sm text-[#999999]">
+                            <li class="hover:text-[#17BBEF]">Headphones</li>
+                            <li class="hover:text-[#17BBEF]">Over Ear Headphones</li>
+                            <li class="hover:text-[#17BBEF]">Workout Headphones</li>
+                            <li class="hover:text-[#17BBEF]">Noise Cancelling Headphones</li>
+                            <li class="hover:text-[#17BBEF]">Headphone Accessories</li>
+                        </ul>
+                    </div>
+                 </div>
+                <!-- col 3 -->
+                 <div class="flex-1">
+                    <!-- judul -->
+                    <div>
+                        <h2 class="font-medium text-lg mb-4">Earbuds</h2>
+                    </div>
+                    <div>
+                        <ul class="flex flex-col gap-y-4 text-sm text-[#999999]">
+                            <li class="hover:text-[#17BBEF]">True Wireless Earbuds</li>
+                            <li class="hover:text-[#17BBEF]">Waterproof Earbuds</li>
+                            <li class="hover:text-[#17BBEF]">Wireless Earbuds for Android</li>
+                            <li class="hover:text-[#17BBEF]">Earbuds for Small Ears</li>
+                            <li class="hover:text-[#17BBEF]">Sleep Earbuds</li>
+                        </ul>
+                    </div>
+                 </div>
+                <!-- col 4 -->
+                 <div class="flex-1">
+                    <!-- judul -->
+                    <div>
+                        <h2 class="font-medium text-lg mb-4">Speakers</h2>
+                    </div>
+                    <div>
+                        <ul class="flex flex-col gap-y-4 text-sm text-[#999999]">
+                            <li class="hover:text-[#17BBEF]">Bluetooth Speakers</li>
+                            <li class="hover:text-[#17BBEF]">Party Speakers</li>
+                            <li class="hover:text-[#17BBEF]">Bass Speakers</li>
+                            <li class="hover:text-[#17BBEF]">Waterproof Bluetooth Speakers</li>
+                            <li class="hover:text-[#17BBEF]">Outdoor Speakers</li>
+                        </ul>
+                    </div>
+                 </div>
+                <!-- col 1 -->
+                 <div class="flex-1">
+                    <!-- judul -->
+                    <div>
+                        <h2 class="font-medium text-lg mb-4">Support</h2>
+                    </div>
+                    <div>
+                        <ul class="flex flex-col gap-y-4 text-sm text-[#999999]">
+                            <li class="hover:text-[#17BBEF]">Support Center</li>
+                            <li class="hover:text-[#17BBEF]">Contact Us</li>
+                            <li class="hover:text-[#17BBEF]">Order Tracker</li>
+                            <li class="hover:text-[#17BBEF]">Process a Warranty</li>
+                            <li class="hover:text-[#17BBEF]">Update Firmware</li>
+                            <li class="hover:text-[#17BBEF]">Document & Drivers</li>
+                            <li class="hover:text-[#17BBEF]">Refurbished Products Warranty</li>
+                            <li class="hover:text-[#17BBEF]">Shipping Policy</li>
+                            <li class="hover:text-[#17BBEF]">Prescription After Sales Policy</li>
+                            <li class="hover:text-[#17BBEF]">A3102 Speaker (Black) Recall</li>
+                        </ul>
+                    </div>
+                 </div>
+                <!-- col 1 -->
+                 <div class="flex-1">
+                    <!-- judul -->
+                    <div>
+                        <h2 class="font-medium text-lg mb-4">Others</h2>
+                    </div>
+                    <div>
+                        <ul class="flex flex-col gap-y-4 text-sm text-[#999999]">
+                            <li class="hover:text-[#17BBEF]">Buy in Bulk</li>
+                            <li class="hover:text-[#17BBEF]">Officially Certified Refurbished Products</li>
+                            <li class="hover:text-[#17BBEF]">Education Discount</li>
+                            <li class="hover:text-[#17BBEF]">Military & First Responders Discount</li>
+                            <li class="hover:text-[#17BBEF]">Become an Affiliate</li>
+                            <li class="hover:text-[#17BBEF]">Earn 10% Referral Cash</li>
+                            <li class="hover:text-[#17BBEF]">Blogs</li>
+                            <li class="hover:text-[#17BBEF]">soundcore Credits</li>
+                        </ul>
+                    </div>
+                 </div>
+             </div>
+
+            <!-- Copyright -->
+            <div class="text-center text-xs text-[#a6a6a6] pt-8 pb-4">
+                &copy; 2026 Soundcore. All rights reserved.
+            </div>
+         </div>
+    </footer>
+
+    <!-- JS -->
+     <script src="./js/main.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+</html>

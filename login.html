@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Page</title>
+  <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="bg-[#17BBEF] min-h-screen flex items-center justify-center font-outfit">
+  <div class="w-full bg-white rounded-lg shadow-xl overflow-hidden mx-10 flex flex-col md:flex-row">
+
+    <!-- kiri -->
+    <div class="hidden md:flex md:w-1/2 bg-black relative items-center justify-center p-10">
+      <div class="absolute inset-0 bg-linear-to-t from-[#17BBEF]/60 to-black"></div>
+      <h1 class="relative text-white text-3xl lg:text-4xl font-semibold leading-snug max-w-sm">
+        Convert your ideas into successful business.
+      </h1>
+    </div>
+
+    <!-- kanan -->
+    <div class="w-full md:w-1/2 p-6 sm:p-10 lg:p-14 flex flex-col justify-center">
+      <div class="flex flex-col items-center md:items-start">
+        <div class="w-full mt-4 mb-4 text-center">
+          <img src="assets/soundcorelogo.avif" class="w-30 mx-auto mb-4" alt="">
+          <h2 class="text-2xl lg:text-3xl font-semibold mb-2 text-gray-800">Get Started</h2>
+          <p class="text-gray-500 text-sm mb-10">Welcome to soundcore — Sound Without Limits.</p>
+          <hr class="text-[#999999]">
+        </div>
+        
+        <form class="w-full space-y-6">
+          <div>
+            <label class="text-sm text-gray-600">Your email</label>
+            <input 
+              type="email"
+              class="w-full mt-2 px-4 py-3 border rounded-md outline-none focus:border-[#17BBEF]"
+              placeholder="example@email.com"
+            />
+          </div>
+
+          <div>
+            <label class="text-sm text-gray-600">Create new password</label>
+            <input 
+              type="password"
+              class="w-full mt-2 px-4 py-3 border rounded-md outline-none focus:border-[#17BBEF]"
+              placeholder="********"
+            />
+          </div>
+          <button type="submit" class="w-full bg-[#17BBEF] text-white py-3 rounded-md font-medium hover:opacity-90 transition"><a href="index.html">Create new account</a></button>
+          <p class="text-sm mt-4 text-gray-500 text-center">
+            Already have account?
+            <a href="#" class="text-[#17BBEF] font-medium underline hover:text-[#0199c7]">Login</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

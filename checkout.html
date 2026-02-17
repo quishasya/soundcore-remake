@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundCore</title>
+
+    <!-- Remix Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Flowbite -->
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <!-- css -->
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="font-outfit">
+    <div class="px-4 py-6">
+        <div class="w-30">
+            <img src="assets/soundcorelogo.avif" alt="">
+        </div>
+    </div>
+    
+    <!-- Accordion -->
+    <div>
+        <!-- Order Summary -->
+        <div id="accordion-flush" class="bg-[#F5F5F5]" data-accordion="collapse" data-active-classes="bg-neutral-primary text-heading" data-inactive-classes="text-body">
+        <h2 id="accordion-flush-heading-1">
+            <button type="button" class="flex items-center w-full py-5 px-4 justify-between font-medium rtl:text-right text-body border border-[#c3c3c3]" data-accordion-target="#accordion-flush-body-1" aria-expanded="true" aria-controls="accordion-flush-body-1">
+            <div class="flex gap-1">
+                <span class="font-light text-[#0a9ed8]">Order Summary</span>
+                <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0 text-[#0584b6]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="10" height="10" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+            </div>
+            <span>$168.98</span>
+            </button>
+        </h2>
+        <div id="accordion-flush-body-1" class="hidden border-b border-[#c3c3c3]" aria-labelledby="accordion-flush-heading-1">
+            <div class="px-4 py-8">
+                <div class="flex justify-between items-center">
+                    <div class="flex">
+                        <img width="50" height="50" src="assets/sleep-earbuds.webp" class="bg-white mr-2" alt="">
+                        <p class="font-light max-w-80">Rave 3 Karaoke Bluetooth Speaker with 2 Wireless Microphones</p>
+                    </div>
+                    <span class="font-medium">$168.98</span>
+                </div>
+                <div class="flex gap-x-3 items-center mt-6">
+                    <input type="text" class="rounded-md w-full font-light py-3 text-[#999999]" placeholder="Discount code or gift card">
+                    <button class="bg-[#dcdcdc] text-[#545454] px-4 py-3 rounded-md">Apply</button>
+                </div>
+                <div class="flex flex-col gap-y-2 mt-6">
+                    <div class="flex justify-between px-1 font-light">
+                        <p>Subtotal</p>
+                        <p>$168.98</p>
+                    </div>
+                    <div class="flex justify-between items-center px-1 font-light">
+                        <p>Shipping</p>
+                        <p class="font-extralight text-sm text-[#616161]">Enter Shipping Adress</p>
+                    </div>
+                    <div class="flex justify-between items-center px-1">
+                        <p class="text-lg font-medium">Total</p>
+                        <div class="flex items-baseline gap-1">
+                            <p class="text-sm font-light text-[#616161]">USD</p>
+                            <p class="text-lg font-medium">$168.98</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Express Checkout -->
+    <div class="mx-4 text-center mt-14">
+        <p class="font-light mb-2 text-sm text-[#6a6a6a]">Express Checkout</p>
+        
+        <div>
+            <button class="w-full bg-[#592FF4] text-white py-2 rounded-lg font-medium text-xl">Shop</button>
+        </div>
+        <div class="flex gap-2 mt-2">
+            <button class="bg-[#FFC439] w-full rounded-lg py-2 font-black text-[#003087] italic text-xl">Pay<span class="text-[#009CDE]">Pal</span></button>
+            <button class="bg-black w-full rounded-lg py-2 text-white text-xl"><i class="ri-google-fill mr-1"></i>Pay</button>
+        </div>
+
+        <div class="flex items-center gap-4 my-6">
+            <div class="flex-1 h-px bg-gray-300"></div>
+            <span class="text-gray-500 text-sm font-medium">OR</span>
+            <div class="flex-1 h-px bg-gray-300"></div>
+        </div>
+    </div>
+
+    <!-- COntact form kebawah -->
+    <div class="px-4 font-light">
+        <div class="flex items-center justify-between mb-4">
+            <h2 class="text-xl font-medium">Contact</h2>
+            <a href="login.html" class="text-[#15beff] text-sm underline">Sign in</a>
+        </div>
+
+        <div class="mb-4">
+            <input type="email" placeholder="Email" class="w-full font-light rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"/>
+        </div>
+        <label class="flex items-center gap-3 mb-8 cursor-pointer">
+            <input type="checkbox" checked class="w-4 h-4 text-blue-500 border-gray-300 rounded focus:ring-blue-500"/>
+            <span class="text-gray-700 font-light">Email me with news and offers</span>
+        </label>
+        <h2 class="text-2xl font-semibold mb-4">Delivery</h2>
+        <div class="mb-4">
+            <select class="w-full rounded-lg border border-gray-300 px-4 py-3 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+            <option>United States</option>
+            <option>Indonesia</option>
+            <option>Singapore</option>
+            </select>
+        </div>
+        <div class="mb-4">
+            <input 
+            type="text"
+            placeholder="First name"
+            class="w-full rounded-lg border border-gray-300 px-4 py-3
+                    focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+        </div>
+        <div class="mb-4">
+            <input 
+            type="text"
+            placeholder="Last name"
+            class="w-full rounded-lg border border-gray-300 px-4 py-3
+                    focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+        </div>
+        <div class="relative mb-4">
+            <input 
+            type="text"
+            placeholder="Address"
+            class="w-full rounded-lg border border-gray-300 px-4 py-3 pr-10
+                    focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+        </div>
+    </div>
+
+    <!-- paymen -->
+    <div class="mx-4 mt-6 bg-white rounded-lg border font-light border-gray-200">
+        <div class="p-6 border-b border-gray-200">
+            <h2 class="text-2xl font-semibold">Payment</h2>
+            <p class="text-gray-500 text-sm mt-1">All transactions are secure and encrypted.</p>
+        </div>
+        <div class="border-b border-gray-200">
+            <label class="flex items-center justify-between p-4 bg-blue-50 border border-blue-400 rounded-t-lg cursor-pointer">
+            <div class="flex items-center gap-3">
+                <input type="radio" checked class="w-4 h-4 text-blue-500 focus:ring-blue-500">
+                <span class="font-medium">Credit card</span>
+            </div>
+            <div class="flex items-center gap-2 text-xs">
+                <span class="px-2 py-1 bg-white border rounded">VISA</span>
+                <span class="px-2 py-1 bg-white border rounded">MC</span>
+                <span class="px-2 py-1 bg-white border rounded">AMEX</span>
+                <span class="px-2 py-1 bg-white border rounded">+5</span>
+            </div>
+            </label>
+            <div class="p-4 space-y-4 bg-gray-50">
+            <div class="relative">
+                <input type="text" placeholder="Card number" class="w-full border border-gray-300 rounded-lg px-4 py-3 pr-1 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <input type="text" placeholder="Expiration date (MM / YY)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <div class="relative">
+                <input type="text" placeholder="Security code"
+                class="w-full border border-gray-300 rounded-lg px-4 py-3 pr-10
+                        focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <span class="absolute right-3 top-3 text-gray-400">?</span>
+            </div>
+
+            <input type="text" placeholder="Name on card"
+                class="w-full border border-gray-300 rounded-lg px-4 py-3
+                    focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+            <label class="flex items-center gap-3">
+                <input type="checkbox" checked class="w-4 h-4 text-blue-500 focus:ring-blue-500">
+                <span class="text-gray-700 text-sm">
+                Use shipping address as billing address
+                </span>
+            </label>
+
+            </div>
+        </div>
+        <div class="divide-y divide-gray-200">
+            <label class="flex items-center justify-between p-4 cursor-pointer">
+            <div class="flex items-center gap-3">
+                <input type="radio" name="payment" class="w-4 h-4 text-blue-500">
+                <div>
+                <p class="font-medium">Shop Pay</p>
+                <p class="text-sm text-gray-500">Pay in full or in installments</p>
+                </div>
+            </div>
+            <span class="text-purple-600 font-semibold">shop</span>
+            </label>
+
+            <label class="flex items-center justify-between p-4 cursor-pointer">
+            <div class="flex items-center gap-3">
+                <input type="radio" name="payment" class="w-4 h-4 text-blue-500">
+                <span class="font-medium">PayPal</span>
+            </div>
+            <span class="text-blue-600 font-semibold">PayPal</span>
+            </label>
+
+            <label class="flex items-center justify-between p-4 cursor-pointer">
+            <div class="flex items-center gap-3">
+                <input type="radio" name="payment" class="w-4 h-4 text-blue-500">
+                <span class="font-medium">Affirm - Pay Over Time</span>
+            </div>
+            <span class="text-gray-700 text-sm border px-2 py-1 rounded">affirm</span>
+            </label>
+
+            <label class="flex items-center justify-between p-4 cursor-pointer">
+            <div class="flex items-center gap-3">
+                <input type="radio" name="payment" class="w-4 h-4 text-blue-500">
+                <span class="font-medium">Flex - Pay with HSA/FSA</span>
+            </div>
+            <span class="bg-indigo-600 text-white text-xs px-2 py-1 rounded">flex</span>
+            </label>
+        </div>
+    </div>
+
+    <!-- tterakhirrrrbgt -->
+    <div class="mx-4 mt-8 p-6 rounded-lg border border-gray-200 font-light">
+        <!-- Title -->
+        <h2 class="text-2xl font-semibold mb-6">Order summary</h2>
+
+        <!-- Product Item -->
+        <div class="flex gap-4 mb-6">
+
+            <!-- Product Image -->
+            <div class="relative w-20 h-20 border-2 border-[#ededed] rounded-lg overflow-hidden">
+            <img src="assets/sleep-earbuds.webp" alt="Product"
+                class="w-full h-full object-cover">
+            </div>
+
+            <!-- Product Info -->
+            <div class="flex-1">
+            <p class="font-medium leading-tight">
+                soundcore Space One Pro | FlexiCurve Over-Ear Headphone
+            </p>
+            <p class="text-sm text-gray-500">Obsidian Black</p>
+            </div>
+
+            <!-- Price -->
+            <div class="font-medium">
+            $168.98
+            </div>
+
+        </div>
+
+        <!-- Discount Input -->
+        <div class="flex gap-3 mb-6">
+            <input type="text"
+            placeholder="Discount code or gift card"
+            class="flex-1 border border-gray-300 rounded-lg px-4 py-3
+                    focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <button class="px-4 py-3 bg-gray-200 rounded-lg text-gray-600 font-medium">
+            Apply
+            </button>
+        </div>
+
+        <!-- Price Breakdown -->
+        <div class="space-y-3 text-sm mb-6">
+
+            <div class="flex justify-between">
+            <span>Subtotal</span>
+            <span>$168.98</span>
+            </div>
+
+            <div class="flex justify-between text-gray-600">
+            <span class="flex items-center gap-2">
+                Order discount
+                <span class="text-xs border px-1 py-0.5 rounded">OFF</span>
+            </span>
+            <span>-</span>
+            </div>
+
+            <div class="flex justify-between text-gray-600">
+            <span class="flex items-center gap-1">
+                Shipping
+                <span class="text-xs">?</span>
+            </span>
+            <span>Enter shipping address</span>
+            </div>
+
+        </div>
+
+        <!-- Total -->
+        <div class="flex justify-between items-end mb-6">
+            <span class="text-xl font-semibold">Total</span>
+            <div class="text-right">
+            <span class="text-xs text-gray-500">USD</span>
+            <span class="text-2xl font-semibold">$168.98</span>
+            </div>
+        </div>
+
+        <!-- CTA Button -->
+        <button class="w-full py-4 bg-[#15beff] hover:bg-[#00abef] text-white text-lg font-medium rounded-xl transition">
+            Review order
+        </button>
+
+    </div>
+
+     
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>

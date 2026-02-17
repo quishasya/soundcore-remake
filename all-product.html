@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundCore</title>
+
+    <!-- Remix Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Flowbite -->
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <!-- css -->
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="font-outfit">
+    <header class="px-3 z-10 w-full bg-black lg:px-10 lg:py-3">
+      <div class="relative py-2">
+        <div
+          class="flex justify-between gap-x-10 w-full top-0 text-white items-center"
+        >
+          <h1 class="italic text-lg lg:text-xl"><a href="index.html">soundcore</a></h1>
+          <div>
+            <a class="md:hidden" href="#"
+              ><i class="ri-shopping-cart-2-line"></i
+            ></a>
+            <a class="md:hidden" id="menu" href="#"
+              ><i class="ri-menu-line"></i
+            ></a>
+
+            <!-- Navbar mobile -->
+            <nav id="navbar" class="hidden md:flex text-sm gap-x-2 lg:text-sm">
+              <a
+                href="#"
+                class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300"
+                >New Releases</a
+              >
+              <a
+                href="#"
+                class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300"
+                >All Product</a
+              >
+              <a
+                href="#"
+                class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300"
+                >Support</a
+              >
+              <a
+                href="#"
+                class="border-b border-transparent hover:border-[#17BBEF] transition-all duration-300"
+                >Contact</a
+              >
+              <span></span>
+              <a href="#"><i class="ri-shopping-cart-2-line"></i></a>
+              <a class="md:hidden lg:flex" id="menu" href="#"
+                ><i class="ri-menu-line"></i
+              ></a>
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navbar desktop -->
+      <nav
+        id="navbar"
+        class="hidden flex-col absolute bg-white w-full p-3 top-0 left-0 gap-y-2"
+      >
+        <a href="#"
+          ><i
+            class="ri-close-line inline-block transition-transform duration-700 hover:rotate-180"
+          ></i
+        ></a>
+        <span class="h-2"></span>
+        <a
+          href="#"
+          class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300"
+          >New Releases</a
+        >
+        <a
+          href="#"
+          class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300"
+          >All Products</a
+        >
+        <a
+          href="#"
+          class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300"
+          >Support</a
+        >
+        <a
+          href="#"
+          class="pb-2 border-b border-gray-200 hover:border-[#17BBEF] hover:text-[#17bbef] transition-all duration-300"
+          >Contact</a
+        >
+        <span class="h-2"></span>
+      </nav>
+    </header>
+
+    <section class="m-4">
+        <h2 class="text-[60px] mb-40">Soundcore Collection</h2>
+        <hr class="mb-4">
+
+        <div>
+            <h4 class="text-[30px] mb-4">Earbuds</h4>
+            <div class="grid grid-cols-2 gap-2 md:grid-cols-4 lg:grid-cols-6">
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <!-- Headphone -->
+        <div class="mt-20">
+            <hr>
+            <h4 class="text-[30px] my-4">Headphone</h4>
+            <div class="grid grid-cols-2 gap-2 md:grid-cols-4 lg:grid-cols-6">
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <!-- Speakers -->
+        <div class="mt-20">
+            <hr>
+            <h4 class="text-[30px] my-4">Speakers</h4>
+            <div class="grid grid-cols-2 gap-2 md:grid-cols-4 lg:grid-cols-6">
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+                <!-- item 1 -->
+                <div>
+                    <div>
+                        <img class="bg-[#f7f7f7] hover:hidden" src="assets/sleep-earbuds.webp" alt="">
+                        <img class="bg-[#f7f7f7] hidden hover:block" src="assets/imgd2.webp" alt="">
+                    </div>
+                    <div class="mt-2">
+                        <div>
+                            <p>Soundcore Sleep A30</p>
+                            <!-- color -->
+                            <div class="mt-2">
+                                <div class="flex gap-x-2">
+                                    <!-- color 1 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#F3E2AC] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 2 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-[#BFCED6] block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                    <!-- color 3 -->
+                                    <form action="">
+                                    <input type="radio" class="hidden" />
+                                    <label
+                                        for="color"
+                                        class="h-4 w-4 bg-pink-300 block rounded-4xl cursor-pointer"
+                                    ></label>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price -->
+                        <p class="font-medium my-2 text-xl">$399.90</p>
+                    </div>
+                    <div class="flex items-center">
+                        <button class="w-full bg-[#15beff] text-white py-1 flex justify-between px-4">Buy Now</button>
+                        <button class="text-sm text-[#15bbef] border-3 border-[#15beff] py-0.75 px-2 hover:bg-[#15beff] hover:text-white"><i class="ri-shopping-cart-line"></i></button>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </section>
+    
+</body>
+</html>
